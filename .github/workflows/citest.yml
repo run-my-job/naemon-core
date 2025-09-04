@@ -1,13 +1,10 @@
 name: citest
 
-on:
-  push:
-  pull_request:
-  release:
+on: push
 
 jobs:
   citest:
-    runs-on: ubuntu-24.04
+    runs-on: puzl-ubuntu-24.04
     steps:
       - uses: actions/checkout@v2
       #- name: Setup tmate session, see https://github.com/marketplace/actions/debugging-with-tmate
